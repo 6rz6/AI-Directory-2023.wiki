@@ -54,6 +54,7 @@
 <h3>Graphical AI's Visual Generators</h3>
 
 *     <a href="https://diffusionart.co/dreamlike-diffusion/">Dreamlike Diffusion</a> - Generates realistic photos using magic prompts ⭐⭐⭐⭐⭐
+      <a href="https://github.com/6rz6/AI-Directory-2023/wiki/AI-Generated-Photos,-Realistic-photo-prompt-research">Amazing Output examples</a>
 *     <a href="https://diffusionart.co/conceptualizer/">Stable Diffusion</a> - Conceptualize Online Image Generation
 *     <a href="https://www.midjourney.com/app/">Midjourney Discord server</a> - dreamlike art generator ⭐⭐⭐⭐
 *     <a href="https://app.songr.ai/">songR</a> - Generates Songs with Vocals and lyrics ⭐⭐
@@ -64,11 +65,10 @@
 *     <a href="https://airtable.com/shrWat9yoXFwOXWQ0/tblxXHpcpjn1POWnh">GPT Resources</a>, <a href="https://www.wikigpt3.com/">WikiGPT3</a>
 *     <a href="https://github.com/radi-cho/awesome-gpt4">Awesome-GPT4</a> 
 *     <a href="https://saasgpters.com/">SaaS GPTers</a> - ChatGPT Resources
-*     <a href="https://addons.mozilla.org/en-US/firefox/addon/superpower-chatgpt/">SuperPower ChatGPT</a> cGPT UI ⭐⭐⭐⭐
-*     <a href="https://chrome.google.com/webstore/detail/superpower-for-chatgpt/amhmeenmapldpjdedekalnfifgnpfnkc">2</a>
+*     <a href="https://addons.mozilla.org/en-US/firefox/addon/superpower-chatgpt/">FF SuperPower ChatGPT</a> cGPT UI ⭐⭐⭐⭐
+*     <a href="https://chrome.google.com/webstore/detail/superpower-for-chatgpt/amhmeenmapldpjdedekalnfifgnpfnkc">Chrome SuperPower ChatGPT</a>
 *     <a href="https://merlin.foyer.work/">Merlin</a> - Enhancement Extensions
-*     <a href="https://en.fofa.info/result?qbase64=ImxvYWRpbmctd3JhcCIgJiYgImJhbGxzIiAmJiAiY2hhdCIgJiYgaXNfZG9tYWluPXRydWU%3D">FOFA</a>
-*     <a href="https://en.fofa.info/result?qbase64=dGl0bGU9PSJDaGF0R1BUIFdlYiI%3D">2</a> - Find No-Login Frontends
+*     <a href="https://en.fofa.info/result?qbase64=ImxvYWRpbmctd3JhcCIgJiYgImJhbGxzIiAmJiAiY2hhdCIgJiYgaXNfZG9tYWluPXRydWU%3D">FOFA</a> / <a href="https://en.fofa.info/result?qbase64=dGl0bGU9PSJDaGF0R1BUIFdlYiI%3D">FOFA2</a> - Find No-Login Frontends
 *     <a href="https://www.reddit.com/r/ChatGPT/">/r/ChatGPT</a> - ChatGPT Subreddit
 *     <a href="https://www.chatpdf.com/">ChatPDF</a> or <a href="https://www.humata.ai/">Humata</a> - Turn Files into Chatbots
 *     <a href="https://www.emergentmind.com/">EmergentMind</a> - AI News
@@ -86,13 +86,13 @@
 *     <a href="https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot">CharacterAI</a> 
 *     <a href="https://github.com/Zero6992/chatGPT-discord-bot">chatGPT-discord-bot</a> - ChatGPT for Discord
 *     <a href="https://github.com/karfly/chatgpt_telegram_bot">ChatGPT Telegram Bot</a> 
-*     <a href="https://github.com/n3d1117/chatgpt-telegram-bot">2</a> / <a href="https://github.com/watscho/chat-gpt-telegram-bot">3</a> 
+*     <a href="https://github.com/n3d1117/chatgpt-telegram-bot">ChatGPT Telegram Bot 2</a> 
+*     <a href="https://github.com/watscho/chat-gpt-telegram-bot">ChatGPT Telegram Bot 3</a> 
 *     <a href="https://github.com/franalgaba/chatgpt-telegram-bot-serverless">chatgpt-telegram-bot-serverless</a> - ChatGPT for Telegram
 *     <a href="https://github.com/fuergaosi233/wechat-chatgpt">WeChat ChatGPT</a> - ChatGPT for WeChat
 *     <a href="https://github.com/pedrorito/ChatGPTSlackBot">ChatGPTSlackBot</a> - ChatGPT for Slack
-*     <a href="https://tools.zmo.ai/webchatgpt">ChatGPT Advanced</a> - Add Search Results to ChatGPT 
-*     <a href="https://discord.com/invite/pkZ3wwuT">Discord</a>
-*     <a href="https://chatgpt4google.com/">ChatGPT4Google</a
+*     <a href="https://tools.zmo.ai/webchatgpt">ChatGPT Advanced</a> - Add Search Results to ChatGPT <a href="https://discord.com/invite/pkZ3wwuT">Discord</a>
+*     <a href="https://chatgpt4google.com/">ChatGPT4Google</a>
 *     <a href="https://chrome.google.com/webstore/detail/sublimegpt-chatgpt-everyw/eecockeebhenbihmkaamjlgoehkngjea">SublimeGPT</a>  
 *     <a href="https://gptgo.ai/">GPTGO</a> - Add ChatGPT to Search Results
 *     <a href="https://andisearch.com/">Andi</a> - AI Powered Search
@@ -128,13 +128,14 @@
 
 <h3>New AI release Indexes</h3>
 
+*     <a href="https://github.com/6rz6/AI-Directory-2023">AI 2023</a> - Frequently Updated AI Directory ⭐⭐⭐⭐⭐
 *     <a href="https://www.futurepedia.io/">Futurepedia</a> - AI Directory
 *     <a href="https://whoisdsmith.gitbook.io/ai-mf/">AI-MF</a> - AI Directory / <a href="https://github.com/whoisdsmith/AI-MTHRFCKR">GitHub</a>
 *     <a href="https://www.aicyclopedia.com/">AIcyclopedia</a> - AI Directory
 *     <a href="https://appraven.net/collection.php?listId=63b5eef1904afd2a981cead0">A.I. Apps</a> - AI iOS App Directory
 *     <a href="https://github.com/owainlewis/awesome-artificial-intelligence#free-content">Awesome Artificial Intelligence</a> - AI Resources Learning
 *     <a href="https://favird.com/">Favird</a> - AI Directory
-*     <a href="https://www.futuretools.io/?pricing-model=free">FutureTools</a> - AI Directory
+*     <a href="https://www.futuretools.io/?pricing-model=free">FutureTools</a> - AI Directory ⭐⭐⭐⭐
 *     <a href="https://toolscout.ai/">ToolScoutAI</a> - AI Directory
 *     <a href="https://library.phygital.plus/">AI Creator Tools</a> - AI Directory
 *     <a href="https://topai.tools/">topai</a> - AI Directory
@@ -162,11 +163,9 @@
 *     <a href="https://huggingface.co/spaces/JavaFXpert/Chat-GPT-LangChain">LangChain</a> - GPT-3.5 Based AI
 *     <a href="https://gpt3.ethio-tech.com/">gpt3</a> - GPT-3 Based AI
 *     <a href="https://transformer.huggingface.co/">Transformer</a> - GPT-2 Based AI
-*     <a href="https://github.com/transitive-bullshit/bing-chat">bing-chat</a> - Bing's Text AI 
-*     <a href="https://github.com/acheong08/EdgeGPT">API</a>
+*     <a href="https://github.com/transitive-bullshit/bing-chat">bing-chat</a> - Bing's Text AI <a href="https://github.com/acheong08/EdgeGPT">API</a>
 *     <a href="https://www.cognosys.ai/">Cognosys</a> - Task-Specific AI Text Generators
-*     <a href="https://novelai.net/">NovelAI</a> / <a href="https://rentry.org/sdg_FAQ">2</a> - Story Writing AI 
-*     <a href="https://pastebin.com/JDyvqZcz">Limit Bypass</a>
+*     <a href="https://novelai.net/">NovelAI</a> / <a href="https://rentry.org/sdg_FAQ">2</a> - Story Writing AI <a href="https://pastebin.com/JDyvqZcz">Limit Bypass</a>
 *     <a href="https://github.com/KoboldAI/KoboldAI-Client">KoboldAI</a> / <a href="https://github.com/henk717/KoboldAI">2</a> - Story Writing AI 
 *     <a href="https://github.com/LostRuins/koboldcpp">GGML Models</a> / <a href="https://lite.koboldai.net/">Web App</a>
 *     <a href="https://dreamily.ai/">Dreamily</a> - Story Writing AI
@@ -178,7 +177,7 @@
 *     <a href="https://papertyper.net/">papertyper</a> - Essay Writing AI
 *     <a href="https://www.essaybot.com/">EssayBot</a> / <a href="https://www.essayaibot.com/">2</a> - Essay Writing AI
 *     <a href="https://www.perfectessaywriter.ai/">PerfectEssayWriter</a> - Essay Writing AI
-*     <a href="https://chatgpt-phantom.vercel.app/">Chat GPTPhantom</a> - Article Writing AI
+*     <a href="https://chatgpt-phantom.vercel.app/">ChatGPT Phantom</a> - Article Writing AI
 *     <a href="https://marmof.com/">Marmof</a> - Creator / Marketing AI
 *     <a href="https://gpt4chat.net/">GPT4Chat</a> or <a href="https://chatgptwriter.ai/">ChatGPT Writer</a> - Email Reply AI
 *     <a href="https://github.com/tom-doerr/codex-readme">codex-readme</a> - README AI Generator
