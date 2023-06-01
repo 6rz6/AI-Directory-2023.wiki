@@ -6,6 +6,21 @@ _Prompt1_:
 _Prompt2_:
 `photo, victoria secret, body paint, tatoo, stunning female, chest and legs model, perfect face, symmetric face, wide angle, golden hazel eyes, trending on  artstation, art by ross tran, artgerm and ilya kuvshinov`
 
+![wd6hand](https://github.com/6rz6/AI-Directory-2023/assets/102882394/5f193064-f277-41f6-a390-c9c0312eefa5)
+![w1](https://github.com/6rz6/AI-Directory-2023/assets/102882394/bf0b3fe4-e8f5-491f-9f48-2ce5b41e784a)
+![w2](https://github.com/6rz6/AI-Directory-2023/assets/102882394/638fb49b-3e68-4dc2-9f08-897a697ebdf8)
+![w3](https://github.com/6rz6/AI-Directory-2023/assets/102882394/befab657-5d5d-4c53-9d82-fac5dea34109)
+![w4](https://github.com/6rz6/AI-Directory-2023/assets/102882394/ac6a4a13-4b69-4c5b-bf25-d5ae21cadce7)
+![w5](https://github.com/6rz6/AI-Directory-2023/assets/102882394/9df3f8aa-f934-4d14-ba02-25a1720c5fb5)
+![w6](https://github.com/6rz6/AI-Directory-2023/assets/102882394/1ef5ef33-36b4-484a-beee-4138a65ffaed)
+![w7](https://github.com/6rz6/AI-Directory-2023/assets/102882394/4d6b6de0-a90b-4c63-894f-91a9eccd671b)
+![w8](https://github.com/6rz6/AI-Directory-2023/assets/102882394/3627baaa-c74c-426f-a109-9a4ee526f73c)
+![w9](https://github.com/6rz6/AI-Directory-2023/assets/102882394/86453d00-b799-4646-95bc-dc10c80cc822)
+![w10](https://github.com/6rz6/AI-Directory-2023/assets/102882394/3f789c3b-231e-431c-9071-38baf2e12bf1)
+![w11](https://github.com/6rz6/AI-Directory-2023/assets/102882394/8cf609f7-c20a-4a94-a7c6-27eee3afa04d)
+![w12](https://github.com/6rz6/AI-Directory-2023/assets/102882394/2392d17d-14aa-4214-aa89-592e49efbc2f)
+![wd5](https://github.com/6rz6/AI-Directory-2023/assets/102882394/4edb38db-4826-4977-b4ea-6fc3ab662a66)
+![wd6](https://github.com/6rz6/AI-Directory-2023/assets/102882394/90467369-2e77-4eca-b83e-99fa38a5abee)
 
 
 
