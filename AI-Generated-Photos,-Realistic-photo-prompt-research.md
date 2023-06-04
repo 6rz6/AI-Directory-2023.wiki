@@ -1,13 +1,11 @@
-## [Rz Dreamlike Photoreal Diffusion 2.0](https://huggingface.co/spaces/rzvn/Rz-DreamlikeArt-PhotoReal-2.0) 
+## [Rz Dreamlike Photoreal Diffusion 2.0 Input Prompts and Image Outputs](https://huggingface.co/spaces/rzvn/Rz-DreamlikeArt-PhotoReal-2.0) 
 
-_Prompt1_: 
-`photo, realistic photo of a stunning female body paint underwear model, with an amazing face and slim body, silk hair, hazel eyes, high quality, symmetric legs, very coherent symmetrical face, fine details, Blade Runner, vaporwave, shaded lighting, legs open, artstation, by artgerm, greg rutkowski, alphonse mucha, amazing face`
+*_Prompt1_:*
 
-_Prompt2_:
-`photo, victoria secret, body paint, tatoo, stunning female, chest and legs model, perfect face, symmetric face, wide angle, golden hazel eyes, trending on  artstation, art by ross tran, artgerm and ilya kuvshinov`
+`photo, body paint, tatoo, stunning female, chest and legs model, perfect face, symmetric face, wide angle, golden hazel eyes, trending on  artstation, art by ross tran, artgerm and ilya kuvshinov`
 
 
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/5f193064-f277-41f6-a390-c9c0312eefa5" height=100% width = 100%>
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/5f193064-f277-41f6-a390-c9c0312eefa5" height=50% width = 60%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/bf0b3fe4-e8f5-491f-9f48-2ce5b41e784a" height=45% width = 45%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/638fb49b-3e68-4dc2-9f08-897a697ebdf8" height=45% width = 45%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/befab657-5d5d-4c53-9d82-fac5dea34109" height=45% width = 45%>
@@ -23,8 +21,12 @@ _Prompt2_:
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/4edb38db-4826-4977-b4ea-6fc3ab662a66" height=45% width = 45%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/90467369-2e77-4eca-b83e-99fa38a5abee" height=45% width = 45%>
 
+<br/>
+![female Tatoo1 two models](https://github.com/6rz6/AI-Directory-2023/assets/102882394/5bc9e6fe-65f5-47cf-b1c4-46a8007ed42a)
 
 
+_Prompt2_: 
+`photo, realistic photo of a stunning female body paint underwear model, with an amazing face and slim body, silk hair, hazel eyes, high quality, symmetric legs, very coherent symmetrical face, fine details, Blade Runner, vaporwave, shaded lighting, legs open, artstation, by artgerm, greg rutkowski, alphonse mucha, amazing face`
 
 
 
