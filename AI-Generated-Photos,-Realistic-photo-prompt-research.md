@@ -5,7 +5,7 @@
 `photo, body paint, tatoo, stunning female, chest and legs model, perfect face, symmetric face, wide angle, golden hazel eyes, trending on  artstation, art by ross tran, artgerm and ilya kuvshinov`
 
 
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/5f193064-f277-41f6-a390-c9c0312eefa5" height=50% width = 60%>
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/5f193064-f277-41f6-a390-c9c0312eefa5" height=50% width = 90%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/bf0b3fe4-e8f5-491f-9f48-2ce5b41e784a" height=45% width = 45%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/638fb49b-3e68-4dc2-9f08-897a697ebdf8" height=45% width = 45%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/befab657-5d5d-4c53-9d82-fac5dea34109" height=45% width = 45%>
@@ -19,10 +19,9 @@
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/8cf609f7-c20a-4a94-a7c6-27eee3afa04d" height=45% width = 45%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/2392d17d-14aa-4214-aa89-592e49efbc2f" height=45% width = 45%>
 <img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/4edb38db-4826-4977-b4ea-6fc3ab662a66" height=45% width = 45%>
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/90467369-2e77-4eca-b83e-99fa38a5abee" height=45% width = 45%>
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/5bc9e6fe-65f5-47cf-b1c4-46a8007ed42a" height=45% width = 45%>
 
 <br/>
-![female Tatoo1 two models](https://github.com/6rz6/AI-Directory-2023/assets/102882394/5bc9e6fe-65f5-47cf-b1c4-46a8007ed42a)
 
 
 _Prompt2_: 
