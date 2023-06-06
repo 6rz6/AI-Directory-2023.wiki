@@ -24,8 +24,10 @@
 <br/>
 
 
+
 _Prompt2_: 
 `photo, realistic photo of a stunning female body paint underwear model, with an amazing face and slim body, silk hair, hazel eyes, high quality, symmetric legs, very coherent symmetrical face, fine details, Blade Runner, vaporwave, shaded lighting, legs open, artstation, by artgerm, greg rutkowski, alphonse mucha, amazing face`
 
+[Try it Yourself using prompt2](https://huggingface.co/spaces/phenomenon1981/DreamlikeArt-PhotoReal-2.0)  <p><a href="https://github.com/gradio-app/gradio/actions/workflows/ui.yml"> <img src="https://github.com/gradio-app/gradio/actions/workflows/ui.yml/badge.svg" alt="gradio-ui" style="max-width: 80%;"></a></p><br/>
 
 
