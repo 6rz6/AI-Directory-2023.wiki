@@ -2,6 +2,9 @@
 
 
 ### Animation & 3D Modeling
+
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/3989cadd-225f-4840-9d63-8e8a247957f5" width="16%" height="16%"><img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/d6ee5071-e2cf-4316-bde6-04f55d34b2a1" width="16%" height="16%"><img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/f0d29f3b-1676-4f7f-b2b9-374b0412a6cb" width="16%" height="16%"><img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/086a049f-5abc-41ec-a789-c79e58db1847" width="16%" height="16%"><img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/92cca722-fa74-4301-aa6c-636e2372b1d2" width="16%" height="16%"><img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/a7a2f233-8384-4b6c-803b-10e049941048" width="16%" height="16%">
+
 | Name | Title | Description | Offer Free Version |
 |---|---|---|:---:|
 | [Kaedim](http://www.kaedim3d.com) | Magically Generate Custom3D Models in Minutes. | Stop losing hours to modeling tools. Generate stunning 3D art with nothing more than an image. | :x: |
