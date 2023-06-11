@@ -6,12 +6,12 @@
 
 **⭐⭐ Created by Rz using Dreamlike Diffusion AI-powered Text to Realistic Photo generator ⭐⭐** 
   
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/0895ebd1-f0f0-4d11-8077-a4b5e273f65c" height=45% width = 45%>
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/818ebbfa-27b0-4c42-8f7d-97736c24523e" height=50% width = 90%>
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/43864167-4672-4ea1-8a22-0c5e832f80bf" height=45% width = 45%>
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/472c4334-0349-4e2d-8a42-78708cfab506" height=45% width = 45%>
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/5a83a071-a4a3-44e7-800c-17c9e6388f8d" height=45% width = 45%>
-<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/4e82e632-9a44-4436-a752-782d104210a8" height=45% width = 45%>
+
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/818ebbfa-27b0-4c42-8f7d-97736c24523e" height=50% width = 75%>
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/43864167-4672-4ea1-8a22-0c5e832f80bf" height=45% width = 75%>
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/472c4334-0349-4e2d-8a42-78708cfab506" height=45% width = 75%>
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/5a83a071-a4a3-44e7-800c-17c9e6388f8d" height=45% width = 75%>
+<img src="https://github.com/6rz6/AI-Directory-2023/assets/102882394/4e82e632-9a44-4436-a752-782d104210a8" height=45% width = 75%>
 
 <br/>
 
@@ -33,11 +33,8 @@
 
 <br/>
 
-
+[Try it Yourself using prompt2 engineered below](https://huggingface.co/spaces/phenomenon1981/DreamlikeArt-PhotoReal-2.0)  <p><a href="https://github.com/gradio-app/gradio/actions/workflows/ui.yml"> <img src="https://github.com/gradio-app/gradio/actions/workflows/ui.yml/badge.svg" alt="gradio-ui" style="max-width: 80%;"></a></p><br/>
 
 _Prompt2_: 
 `photo, realistic photo of a stunning female body paint underwear model, with an amazing face and slim body, silk hair, hazel eyes, high quality, symmetric legs, very coherent symmetrical face, fine details, Blade Runner, vaporwave, shaded lighting, legs open, artstation, by artgerm, greg rutkowski, alphonse mucha, amazing face`
-
-[Try it Yourself using prompt2](https://huggingface.co/spaces/phenomenon1981/DreamlikeArt-PhotoReal-2.0)  <p><a href="https://github.com/gradio-app/gradio/actions/workflows/ui.yml"> <img src="https://github.com/gradio-app/gradio/actions/workflows/ui.yml/badge.svg" alt="gradio-ui" style="max-width: 80%;"></a></p><br/>
-
 
